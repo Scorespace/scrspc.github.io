@@ -1,12 +1,12 @@
 ---
 import Page from '../layouts/Page.astro';
 
-const lastUpdated = 'September 25, 2026';
+const lastUpdated = 'November 30, 2026';
 ---
 
 <Page
   title="Privacy Policy - ScoreSpace"
-  description="How ScoreSpace, Inc. handles information in the games we publish on iMessage, YouTube Playables, Discord, Reddit, and the web."
+  description="How ScoreSpace, Inc. handles information in the games we publish on iMessage, YouTube Playables, Discord, Reddit, and the web, and in Bob, our AI game host."
   heading="Privacy Policy"
   subtitle={`Last updated: ${lastUpdated}`}
 >
@@ -17,10 +17,11 @@ const lastUpdated = 'September 25, 2026';
         This policy explains how <strong>ScoreSpace, Inc.</strong> ("ScoreSpace," "we," "us," or
         "our") handles information in connection with the games we publish (the "Games") on
         iMessage, YouTube Playables, Discord, Reddit, and the web, including on our
-        own domains and on itch.io.
+        own domains and on itch.io. It also covers Bob, our AI game host, described in
+        section 4.6.
       </p>
       <p>
-        By playing the Games you agree to this policy. If you do not agree, please do not play.
+        By playing the Games or using Bob you agree to this policy. If you do not agree, please do not play.
         Questions go to <a href="mailto:legal@scorespace.net">legal@scorespace.net</a>.
       </p>
 
@@ -86,7 +87,8 @@ const lastUpdated = 'September 25, 2026';
       <p>
         The Games never transmit the contents of the puzzles themselves: answers, solutions,
         words, letters or guesses. We do not receive your password, contacts, photos, location, or
-        the contents of your messages.
+        the contents of your messages. Bob, which you talk to by text message, works differently;
+        section 4.6 describes what it collects.
       </p>
       <p>
         The Games contain no advertising SDK of our own. We do not track you across other
@@ -101,6 +103,7 @@ const lastUpdated = 'September 25, 2026';
 
       <h3>4.1 iMessage</h3>
       <p>
+        This section covers the Games on iMessage; Bob is covered in section 4.6.
         An iMessage app is not a conventional app. Apple provides the Games with an anonymous,
         per-app identifier for each participant in a conversation, a random value that has no
         meaning outside that Game, and provides no way to request anything further. We do not
@@ -159,6 +162,39 @@ const lastUpdated = 'September 25, 2026';
         <a href="https://itch.io/docs/legal/privacy-policy" target="_blank" rel="noopener noreferrer">itch.io Privacy Policy</a>.
       </p>
 
+      <h3>4.6 Bob (Bob for iMessage)</h3>
+      <p>
+        Bob is an app and iMessage app where you text bob, our AI game host, on a phone number we
+        operate. To use Bob we process:
+      </p>
+      <ul>
+        <li>
+          Your phone number or the email address iMessage sends from. We store it only as a keyed
+          hash, not in readable form, and show only its last two digits. We use it for your
+          account, the invite-only waitlist, and your invites. The same applies to numbers you type
+          in to invite a friend.
+        </li>
+        <li>
+          Your name, if you give one, and your email address, if you contact us or iMessage sends
+          from it.
+        </li>
+        <li>
+          Messages you send to bob, and his replies. These pass through Linq, which runs bob's
+          iMessage number. They are processed by Anthropic, whose AI model writes bob's replies.
+        </li>
+        <li>
+          A push notification token, so we can tell you when your spot on the waitlist opens.
+        </li>
+        <li>
+          Your bob+ subscription. Apple processes it. We see only whether bob+ is active, never
+          your payment details.
+        </li>
+      </ul>
+      <p>
+        You can delete your Bob account at any time in the app (Settings &gt; Account &gt; Delete
+        my account) or by texting bob "delete my account".
+      </p>
+
       <h2>5. How we use this information</h2>
       <ul>
         <li>To operate the Games, and in particular to keep a shared game synchronised between players' devices.</li>
@@ -179,7 +215,7 @@ const lastUpdated = 'September 25, 2026';
       </p>
 
       <h2>6. Who else receives it</h2>
-      <p>For the Games on iMessage, Discord, and the web:</p>
+      <p>For the Games on iMessage, Discord, and the web, and for Bob:</p>
       <ul>
         <li>
           <strong>PostHog</strong>, for product analytics.
@@ -188,6 +224,14 @@ const lastUpdated = 'September 25, 2026';
         <li>
           <strong>Cloudflare</strong>, our hosting and network provider.
           <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Privacy policy</a>
+        </li>
+        <li>
+          <strong>Linq</strong>, which runs bob's iMessage line.
+          <a href="https://linqapp.com/policies/privacy-policy" target="_blank" rel="noopener noreferrer">Privacy policy</a>
+        </li>
+        <li>
+          <strong>Anthropic</strong>, the AI model that writes bob's replies.
+          <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener noreferrer">Privacy policy</a>
         </li>
       </ul>
       <p>
