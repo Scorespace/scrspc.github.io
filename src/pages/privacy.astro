@@ -1,7 +1,7 @@
 ---
 import Page from '../layouts/Page.astro';
 
-const lastUpdated = 'November 30, 2026';
+const lastUpdated = 'December 3, 2026';
 ---
 
 <Page
@@ -175,8 +175,8 @@ const lastUpdated = 'November 30, 2026';
           in to invite a friend.
         </li>
         <li>
-          Your name, if you give one, and your email address, if you contact us or iMessage sends
-          from it.
+          Your name, if you give one, and your email address, if you contact us, share it with
+          bob, or iMessage sends from it.
         </li>
         <li>
           Messages you send to bob, and his replies. These pass through Linq, which runs bob's
@@ -191,6 +191,20 @@ const lastUpdated = 'November 30, 2026';
         </li>
       </ul>
       <p>
+        <strong>Usage stats.</strong> To fix bugs and make Bob better, we collect basic stats about
+        how the app is used, such as which games are played, which features are used, and how
+        quickly and reliably bob replies. These stats are linked to a private code made from your
+        phone number, never the number itself, and we don't store your IP address.
+      </p>
+      <p>
+        <strong>Improving replies.</strong> We may review chats with bob to make his replies
+        better. Phone numbers, emails and links are removed first.
+      </p>
+      <p>
+        <strong>Game updates.</strong> If you share your email with bob, we'll send you game
+        updates. Every email has an unsubscribe link, and you can ask bob to stop anytime.
+      </p>
+      <p>
         You can delete your Bob account at any time in the app (Settings &gt; Account &gt; Delete
         my account) or by texting bob "delete my account".
       </p>
@@ -198,10 +212,11 @@ const lastUpdated = 'November 30, 2026';
       <h2>5. How we use this information</h2>
       <ul>
         <li>To operate the Games, and in particular to keep a shared game synchronised between players' devices.</li>
-        <li>To understand how the Games are used, so that we can improve them.</li>
+        <li>To understand how the Games and Bob are used, so that we can improve them, including bob's replies.</li>
         <li>To diagnose errors and crashes.</li>
         <li>To detect fraud, abuse and cheating, and to enforce our Terms.</li>
         <li>To deliver purchases you make through Discord or Reddit.</li>
+        <li>To send you game updates by email, if you share your email with bob.</li>
       </ul>
       <p>
         Where the law of your country requires a legal basis, we rely on the need to perform our
@@ -218,7 +233,8 @@ const lastUpdated = 'November 30, 2026';
       <p>For the Games on iMessage, Discord, and the web, and for Bob:</p>
       <ul>
         <li>
-          <strong>PostHog</strong>, for product analytics.
+          <strong>PostHog</strong>, for product analytics. For Bob we also use it to improve bob's
+          replies and to send game update emails.
           <a href="https://posthog.com/privacy" target="_blank" rel="noopener noreferrer">Privacy policy</a>
         </li>
         <li>
