@@ -1,7 +1,7 @@
 ---
 import Page from '../layouts/Page.astro';
 
-const lastUpdated = 'December 3, 2026';
+const lastUpdated = 'December 29, 2026';
 ---
 
 <Page
@@ -32,8 +32,8 @@ const lastUpdated = 'December 3, 2026';
       <ul>
         <li>
           On <strong>iMessage, Discord, and the web</strong>, the Games talk to servers we
-          run on Cloudflare and report usage to PostHog, our analytics provider. Sections 2 and 3
-          describe what those Games collect.
+          run on Cloudflare and report usage to PostHog, our analytics provider, or to our own
+          analytics on those servers. Sections 2 and 3 describe what those Games collect.
         </li>
         <li>
           On <strong>YouTube Playables and Reddit</strong>, the Games run entirely inside those
@@ -139,6 +139,10 @@ const lastUpdated = 'December 3, 2026';
         what was bought, when, and by which user ID. We never receive payment card or billing
         details. Discord's own practices are described in the
         <a href="https://discord.com/privacy" target="_blank" rel="noopener noreferrer">Discord Privacy Policy</a>.
+      </p>
+      <p>
+        <strong>Blackjack.</strong> We collect gameplay, purchase and error data linked to a player
+        ID to run and improve the game. We don't store your Discord name or IP address with it.
       </p>
 
       <h3>4.4 Reddit</h3>
@@ -277,10 +281,13 @@ const lastUpdated = 'December 3, 2026';
       <p>
         Game state is retained while a game remains available to play or to look back on. Usage
         information is retained according to our analytics provider's retention period and is
-        deleted when that period elapses. Purchase records are kept for as long as needed to honour
-        the purchase and to meet our legal and accounting obligations. Information stored on your
-        device or in your browser remains there until you delete the Game or clear the site's data.
-        Information held by YouTube or Reddit is kept according to their own policies.
+        deleted when that period elapses. In our own analytics, used by Blackjack on Discord,
+        activity linked to a player ID is deleted after about 35 days, and error records 90 days
+        after the error was last seen. Daily totals that aren't linked to a player are kept longer.
+        Purchase records are kept for as long as needed to honour the purchase and to meet our legal
+        and accounting obligations. Information stored on your device or in your browser remains
+        there until you delete the Game or clear the site's data. Information held by YouTube or
+        Reddit is kept according to their own policies.
       </p>
 
       <h2>8. Your choices and your rights</h2>
