@@ -1,7 +1,7 @@
 ---
 import Page from '../layouts/Page.astro';
 
-const lastUpdated = 'December 29, 2026';
+const lastUpdated = 'December 30, 2026';
 ---
 
 <Page
@@ -32,8 +32,9 @@ const lastUpdated = 'December 29, 2026';
       <ul>
         <li>
           On <strong>iMessage, Discord, and the web</strong>, the Games talk to servers we
-          run on Cloudflare and report usage to PostHog, our analytics provider, or to our own
-          analytics on those servers. Sections 2 and 3 describe what those Games collect.
+          run on Cloudflare. On iMessage and the web they report usage to PostHog, our analytics
+          provider. On Discord they report it to our own analytics on those servers, not to
+          PostHog. Sections 2 and 3 describe what those Games collect.
         </li>
         <li>
           On <strong>YouTube Playables and Reddit</strong>, the Games run entirely inside those
@@ -237,8 +238,9 @@ const lastUpdated = 'December 29, 2026';
       <p>For the Games on iMessage, Discord, and the web, and for Bob:</p>
       <ul>
         <li>
-          <strong>PostHog</strong>, for product analytics. For Bob we also use it to improve bob's
-          replies and to send game update emails.
+          <strong>PostHog</strong>, for product analytics in Bob and in the Games on iMessage and
+          the web, not on Discord. For Bob we also use it to improve bob's replies and to send game
+          update emails.
           <a href="https://posthog.com/privacy" target="_blank" rel="noopener noreferrer">Privacy policy</a>
         </li>
         <li>
@@ -281,9 +283,8 @@ const lastUpdated = 'December 29, 2026';
       <p>
         Game state is retained while a game remains available to play or to look back on. Usage
         information is retained according to our analytics provider's retention period and is
-        deleted when that period elapses. In our own analytics, used by Blackjack on Discord,
-        activity linked to a player ID is deleted after about 35 days, and error records 90 days
-        after the error was last seen. Daily totals that aren't linked to a player are kept longer.
+        deleted when that period elapses. In our own analytics, used by Blackjack on Discord, data
+        linked to a player ID is kept for as long as we need it to run and improve the game.
         Purchase records are kept for as long as needed to honour the purchase and to meet our legal
         and accounting obligations. Information stored on your device or in your browser remains
         there until you delete the Game or clear the site's data. Information held by YouTube or
